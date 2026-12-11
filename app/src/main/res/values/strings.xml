@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Калькулятор</string>
+    <string name="screen_title">Калькулятор</string>
+    <string name="screen_subtitle">tsikh · pr-25.107k</string>
+    <string name="lab_label">Практическая работа №9</string>
+    <string name="error_division_by_zero">Ошибка: деление на ноль</string>
+    <string name="error_invalid_input">Ошибка: неверный ввод</string>
+    <string name="error_overflow">Ошибка: число слишком велико</string>
+</resources>
